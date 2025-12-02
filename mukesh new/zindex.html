@@ -1,0 +1,31 @@
+<div class="container">
+  <div class="box1">Box 1</div>
+  <div class="box2">Box 2</div>
+</div>
+
+<style>
+.container {
+  position: relative;
+}
+
+.box1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  z-index: 2;
+}
+
+.box2 {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+  z-index: 1;
+}
+</style>
+<!--z index is to overlay higer vale is loverlay by lower in this the box 2 (red)is over the blue box -->

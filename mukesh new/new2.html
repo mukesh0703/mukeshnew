@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Website with Nav Bar</title>
+    <style>
+       *{ margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+       }
+       nav {
+    background: linear-gradient(45deg, #1e3c72, #2a5298);
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+}
+
+  nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+       
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- PAGE CONTENT -->
+    <div class="container">
+        <h1 id="home">Welcome to My Website</h1>
+        <p>This is a simple page with a CSS navigation bar.</p>
+
+        <h2 id="about">About Me</h2>
+        <p>I am learning HTML and CSS to build websites!</p>
+
+        <h2 id="contact">Contact</h2>
+        <p>Email: example@email.com</p>
+    </div>
+
+</body>
+</html>

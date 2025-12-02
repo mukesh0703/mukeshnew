@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RideGo - Ride. Relax. Recharge.</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('https://images.unsplash.com/photo-1502877338535-766e1452684a') no-repeat center/cover;
+      height: 100vh;
+      color: white;
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.6);
+      height: 100vh;
+      width: 100%;
+      padding: 30px;
+    }
+
+    .header {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .header h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .search-bar {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .search-bar input {
+      width: 300px;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+    }
+
+    .rides-section {
+      margin-top: 50px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(5px);
+      padding: 20px;
+      width: 250px;
+      border-radius: 15px;
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+    }
+
+    .card button {
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: orange;
+      border: none;
+      color: black;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .stats {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <nav style="display:flex; justify-content:space-between; align-items:center; padding:15px 30px; background:rgba(0,0,0,0.7); backdrop-filter:blur(5px); position:fixed; top:0; width:98%; z-index:10;">
+  <h2 style="margin:0; color:orange;">RideGo</h2>
+  <div>
+    <a href="#" style="margin-right:20px; color:white; text-decoration:none; font-size:18px;">Home</a>
+    <a href="#about" style="margin-right:20px; color:white; text-decoration:none; font-size:18px;">About</a>
+    <a href="#support" style="margin-right:20px; color:white; text-decoration:none; font-size:18px;">Support</a>
+    <button style="padding:8px 18px; background:orange; border:none; border-radius:8px; font-weight:bold; cursor:pointer;">Login</button>
+  </div>
+</nav>
+
+<div class="overlay" style="padding-top:120px;">
+    <div class="header">
+      <h1>RideGo</h1>
+      <p>Ride. Relax. Recharge.</p>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search weekend rides..." />
+    </div>
+
+    <div class="rides-section">
+      <div class="card">
+        <h3>ECR Bike Ride</h3>
+        <p>🕒 Saturday 6 AM</p>
+        <p>🏍️ Chennai → ECR</p>
+        <button>Join Ride</button>
+      </div>
+
+      <div class="card">
+        <h3>Vellore Trek</h3>
+        <p>🕒 Sunday 5 AM</p>
+        <p>🏍️ Chennai → Vellore</p>
+        <button>Join Ride</button>
+      </div>
+    </div>
+    <div class="stats">
+      🚴 Riders Joined: <b>124</b> &nbsp;&nbsp; | &nbsp;&nbsp; 🏍️ Available Vehicles: <b>87</b>
+          <div style="text-align:center; margin-top:30px;">
+        <button style="padding:10px 20px; border:none; background:orange; border-radius:8px; font-weight:bold; cursor:pointer;">Login</button>
+        <button style="padding:10px 20px; border:none; background:white; border-radius:8px; font-weight:bold; cursor:pointer; margin-left:10px;">Support</button>
+        <button style="padding:10px 20px; border:none; background:white; border-radius:8px; font-weight:bold; cursor:pointer; margin-left:10px;">About</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
+
